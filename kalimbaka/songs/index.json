@@ -687,6 +687,20 @@
       "artist": "The Kid LAROI & Justin Bieber",
       "group": "Justin Bieber",
       "midi": "justin_bieber/justin_bieber_stay.mid"
+    },
+    {
+      "id": "jack-savoretti-soldiers-eyes",
+      "title": "Jack Savoretti - Soldier's Eyes (Peaceful Piano Cover)",
+      "artist": "Jack Savoretti",
+      "group": "Jack Savoretti",
+      "midi": "jack_savoretti/jack_savoretti_soldiers_eyes.mid"
+    },
+    {
+      "id": "up-married-life",
+      "title": "Married Life (from Up)",
+      "artist": "Michael Giacchino",
+      "group": "Up",
+      "midi": "up/up_married_life.mid"
     }
   ]
 }
