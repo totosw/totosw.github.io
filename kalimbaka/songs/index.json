@@ -701,6 +701,27 @@
       "artist": "Michael Giacchino",
       "group": "Up",
       "midi": "up/up_married_life.mid"
+    },
+    {
+      "id": "green-day-boulevard-of-broken-dreams",
+      "title": "Green Day - Boulevard of Broken Dreams",
+      "artist": "Green Day",
+      "group": "Green Day",
+      "midi": "green_day/green_day_boulevard_of_broken_dreams.mid"
+    },
+    {
+      "id": "ladytron-destroy-everything-you-touch",
+      "title": "Ladytron - Destroy Everything You Touch",
+      "artist": "Ladytron",
+      "group": "Ladytron",
+      "midi": "ladytron/ladytron_destroy_everything_you_touch.mid"
+    },
+    {
+      "id": "damien-rice-9-crimes",
+      "title": "Damien Rice - 9 Crimes",
+      "artist": "Damien Rice",
+      "group": "Damien Rice",
+      "midi": "damien_rice/damien_rice_9_crimes.mid"
     }
   ]
 }
