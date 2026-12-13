@@ -8,7 +8,7 @@
     "time": "Time",
     "paused": "Paused",
     "completed": "Completed",
-    "simulate": "Simulate",
+    "simulate": "Demo",
     "stop": "Stop",
     "bluetooth": "Bluetooth",
     "connectRoller": "Connect roller",
@@ -102,12 +102,16 @@
     "unsupportedFormat": "unsupported or incorrect format",
     "unexpectedError": "unexpected error",
     "routeFallback": "Route",
-    "filesSummary": "{{added}} added · {{errors}} errors"
+    "filesSummary": "{{added}} added · {{errors}} errors",
+    "findingPhotos": "Searching photos and places... {{done}}/{{total}}"
   },
   "toast": {
     "rollerConnected": "Roller connected",
     "rollerDisconnected": "Roller disconnected",
-    "cadenceConnected": "Cadence sensor connected"
+    "cadenceConnected": "Cadence sensor connected",
+    "photosAdded": "{{count}} POI(s) added (photos & places)",
+    "photosNone": "No new photos or places found",
+    "photosCancelled": "Photo and place search cancelled"
   },
   "reconnect": {
     "title": "Reconnect device",
@@ -129,7 +133,8 @@
     "confirmDeleteRoute": "Delete \"{{name}}\" from My Routes?",
     "noBleService": "No compatible BLE service found (FTMS / Cycling Power)",
     "noMatchingPoints": "No matching points found in this block.",
-    "kmzNoKml": "The KMZ file does not contain a valid KML file"
+    "kmzNoKml": "The KMZ file does not contain a valid KML file",
+    "photos": "Error searching photos and places: {{error}}"
   },
   "routes": {
     "title": "Select or Load Route",
@@ -140,6 +145,8 @@
     "downloadGpx": "Process and download GPX",
     "preview": "Profile preview",
     "sessionStats": "Session statistics",
+    "enrichPhotos": "Enrich route with photos & places",
+    "cancelEnrich": "Cancel photo and place search",
     "deleteFromMine": "Delete from My Routes",
     "usageOnce": "Used {{count}} time",
     "usageMany": "Used {{count}} times",
@@ -467,8 +474,8 @@
           "desc": "Live summary of your pedaling: watts per kilo (W/kg), speed and training time. Also shows the session status (paused or completed)."
         },
         "modeSwitch": {
-          "title": "Simulate / Bluetooth mode",
-          "desc": "Changes the data source of your session. «Simulate» uses test data to train without a trainer; «Bluetooth» waits for the signal from your trainer and real sensors."
+          "title": "Demo / Bluetooth mode",
+          "desc": "Changes the data source of your session. «Demo» uses test data to train without a trainer; «Bluetooth» waits for the signal from your trainer and real sensors."
         },
         "bleConnect": {
           "title": "Connect roller",

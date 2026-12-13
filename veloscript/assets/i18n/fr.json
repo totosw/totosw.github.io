@@ -8,7 +8,7 @@
     "time": "Temps",
     "paused": "En pause",
     "completed": "Terminé",
-    "simulate": "Simuler",
+    "simulate": "Demo",
     "stop": "Arrêter",
     "bluetooth": "Bluetooth",
     "connectRoller": "Connecter le home-trainer",
@@ -102,12 +102,16 @@
     "unsupportedFormat": "format non pris en charge ou incorrect",
     "unexpectedError": "erreur inattendue",
     "routeFallback": "Route",
-    "filesSummary": "{{added}} route(s) ajoutée(s) · {{errors}} erreur(s)"
+    "filesSummary": "{{added}} route(s) ajoutée(s) · {{errors}} erreur(s)",
+    "findingPhotos": "Recherche de photos et de lieux... {{done}}/{{total}}"
   },
   "toast": {
     "rollerConnected": "Home-trainer connecté",
     "rollerDisconnected": "Home-trainer déconnecté",
-    "cadenceConnected": "Capteur de cadence connecté"
+    "cadenceConnected": "Capteur de cadence connecté",
+    "photosAdded": "{{count}} point(s) ajouté(s) (photos et lieux)",
+    "photosNone": "Aucune nouvelle photo ni aucun nouveau lieu trouvé",
+    "photosCancelled": "Recherche de photos et de lieux annulée"
   },
   "reconnect": {
     "title": "Reconnecter l'appareil",
@@ -129,7 +133,8 @@
     "confirmDeleteRoute": "Supprimer « {{name}} » de Mes Routes ?",
     "noBleService": "Aucun service BLE compatible trouvé (FTMS / Cycling Power)",
     "noMatchingPoints": "Aucun point correspondant trouvé dans ce bloc.",
-    "kmzNoKml": "Le fichier KMZ ne contient pas de fichier KML valide"
+    "kmzNoKml": "Le fichier KMZ ne contient pas de fichier KML valide",
+    "photos": "Erreur lors de la recherche de photos et de lieux : {{error}}"
   },
   "routes": {
     "title": "Sélectionner ou Charger une Route",
@@ -140,6 +145,8 @@
     "downloadGpx": "Traiter et télécharger le GPX",
     "preview": "Aperçu du profil",
     "sessionStats": "Statistiques de session",
+    "enrichPhotos": "Enrichir la route avec photos et lieux",
+    "cancelEnrich": "Annuler la recherche de photos et de lieux",
     "deleteFromMine": "Supprimer de Mes Routes",
     "usageOnce": "Utilisée {{count}} fois",
     "usageMany": "Utilisée {{count}} fois",
@@ -467,8 +474,8 @@
           "desc": "Résumé en direct de votre pédalage : watts par kilo (W/kg), vitesse et temps d'entraînement. Affiche aussi l'état de la session (en pause ou terminée)."
         },
         "modeSwitch": {
-          "title": "Mode Simuler / Bluetooth",
-          "desc": "Change la source de données de votre session. « Simuler » utilise des données de test pour s'entraîner sans home-trainer ; « Bluetooth » attend le signal de votre home-trainer et de vrais capteurs."
+          "title": "Mode Demo / Bluetooth",
+          "desc": "Change la source de données de votre session. «Demo» utilise des données de test pour s'entraîner sans home-trainer ; «Bluetooth» attend le signal de votre home-trainer et de vrais capteurs."
         },
         "bleConnect": {
           "title": "Connecter le home-trainer",

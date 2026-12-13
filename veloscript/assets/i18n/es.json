@@ -8,7 +8,7 @@
     "time": "Tiempo",
     "paused": "Pausado",
     "completed": "Completado",
-    "simulate": "Simular",
+    "simulate": "Demo",
     "stop": "Detener",
     "bluetooth": "Bluetooth",
     "connectRoller": "Conectar Rodillo",
@@ -102,12 +102,16 @@
     "unsupportedFormat": "formato no soportado o incorrecto",
     "unexpectedError": "error inesperado",
     "routeFallback": "Ruta",
-    "filesSummary": "{{added}} ruta(s) añadida(s) · {{errors}} error(es)"
+    "filesSummary": "{{added}} ruta(s) añadida(s) · {{errors}} error(es)",
+    "findingPhotos": "Buscando fotos y lugares... {{done}}/{{total}}"
   },
   "toast": {
     "rollerConnected": "Rodillo conectado",
     "rollerDisconnected": "Rodillo desconectado",
-    "cadenceConnected": "Sensor de cadencia conectado"
+    "cadenceConnected": "Sensor de cadencia conectado",
+    "photosAdded": "{{count}} punto(s) añadido(s) (fotos y lugares)",
+    "photosNone": "No se encontraron fotos ni lugares nuevos",
+    "photosCancelled": "Búsqueda de fotos y lugares cancelada"
   },
   "reconnect": {
     "title": "Reconectar dispositivo",
@@ -129,7 +133,8 @@
     "confirmDeleteRoute": "¿Eliminar \"{{name}}\" de Mis Rutas?",
     "noBleService": "No se encontró ningún servicio BLE compatible (FTMS / Cycling Power)",
     "noMatchingPoints": "No se encontraron puntos coincidentes en este bloque.",
-    "kmzNoKml": "El archivo KMZ no contiene un archivo KML válido"
+    "kmzNoKml": "El archivo KMZ no contiene un archivo KML válido",
+    "photos": "Error buscando fotos y lugares: {{error}}"
   },
   "routes": {
     "title": "Seleccionar o Cargar Ruta",
@@ -140,6 +145,8 @@
     "downloadGpx": "Procesar y descargar GPX",
     "preview": "Vista previa del perfil",
     "sessionStats": "Estadísticas de sesión",
+    "enrichPhotos": "Enriquecer ruta con fotos y lugares",
+    "cancelEnrich": "Cancelar búsqueda de fotos y lugares",
     "deleteFromMine": "Eliminar de Mis Rutas",
     "usageOnce": "Usada {{count}} vez",
     "usageMany": "Usada {{count}} veces",
@@ -467,8 +474,8 @@
           "desc": "Resumen en vivo de tu pedaleo: vatios por kilo (W/kg), velocidad y tiempo de entrenamiento. También muestra el estado de la sesión (pausada o completada)."
         },
         "modeSwitch": {
-          "title": "Modo Simular / Bluetooth",
-          "desc": "Cambia la fuente de datos de tu sesión. «Simular» usa datos de prueba para entrenar sin rodillo; «Bluetooth» espera la señal de tu rodillo y sensores reales."
+          "title": "Modo Demo / Bluetooth",
+          "desc": "Cambia la fuente de datos de tu sesión. «Demo» usa datos de prueba para entrenar sin rodillo; «Bluetooth» espera la señal de tu rodillo y sensores reales."
         },
         "bleConnect": {
           "title": "Conectar rodillo",

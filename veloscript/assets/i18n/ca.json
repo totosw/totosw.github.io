@@ -8,7 +8,7 @@
     "time": "Temps",
     "paused": "En pausa",
     "completed": "Completat",
-    "simulate": "Simular",
+    "simulate": "Demo",
     "stop": "Aturar",
     "bluetooth": "Bluetooth",
     "connectRoller": "Connectar rodillo",
@@ -102,12 +102,16 @@
     "unsupportedFormat": "format no suportat o incorrecte",
     "unexpectedError": "error inesperat",
     "routeFallback": "Ruta",
-    "filesSummary": "{{added}} ruta(es) afegides · {{errors}} error(s)"
+    "filesSummary": "{{added}} ruta(es) afegides · {{errors}} error(s)",
+    "findingPhotos": "Cercant fotos i llocs... {{done}}/{{total}}"
   },
   "toast": {
     "rollerConnected": "Rodillo connectat",
     "rollerDisconnected": "Rodillo desconnectat",
-    "cadenceConnected": "Sensor de cadència connectat"
+    "cadenceConnected": "Sensor de cadència connectat",
+    "photosAdded": "{{count}} punt(s) afegit(s) (fotos i llocs)",
+    "photosNone": "No s'han trobat fotos ni llocs nous",
+    "photosCancelled": "Cerca de fotos i llocs cancel·lada"
   },
   "reconnect": {
     "title": "Reconnectar dispositiu",
@@ -129,7 +133,8 @@
     "confirmDeleteRoute": "Vols eliminar \"{{name}}\" de Les Meves Rutes?",
     "noBleService": "No s'ha trobat cap servei BLE compatible (FTMS / Cycling Power)",
     "noMatchingPoints": "No s'han trobat punts coincidents en aquest bloc.",
-    "kmzNoKml": "El fitxer KMZ no conté un fitxer KML vàlid"
+    "kmzNoKml": "El fitxer KMZ no conté un fitxer KML vàlid",
+    "photos": "Error cercant fotos i llocs: {{error}}"
   },
   "routes": {
     "title": "Seleccionar o Carregar Ruta",
@@ -140,6 +145,8 @@
     "downloadGpx": "Processar i descarregar GPX",
     "preview": "Vista prèvia del perfil",
     "sessionStats": "Estadístiques de sessió",
+    "enrichPhotos": "Enriquir ruta amb fotos i llocs",
+    "cancelEnrich": "Cancel·lar cerca de fotos i llocs",
     "deleteFromMine": "Eliminar de Les Meves Rutes",
     "usageOnce": "Usada {{count}} vegada",
     "usageMany": "Usada {{count}} vegades",
@@ -467,8 +474,8 @@
           "desc": "Resum en viu del teu pedaleig: watts per quilo (W/kg), velocitat i temps d'entrenament. També mostra l'estat de la sessió (en pausa o completada)."
         },
         "modeSwitch": {
-          "title": "Mode Simular / Bluetooth",
-          "desc": "Canvia la font de dades de la teva sessió. «Simular» usa dades de prova per entrenar sense rodillo; «Bluetooth» espera el senyal del teu rodillo i sensors reals."
+          "title": "Mode Demo / Bluetooth",
+          "desc": "Canvia la font de dades de la teva sessió. «Demo» usa dades de prova per entrenar sense rodillo; «Bluetooth» espera el senyal del teu rodillo i sensors reals."
         },
         "bleConnect": {
           "title": "Connectar rodillo",
