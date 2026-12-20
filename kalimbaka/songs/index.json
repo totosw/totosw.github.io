@@ -486,6 +486,27 @@
       "midi": "amelie/la_valse_d_amelie_yann_tiersen.mid"
     },
     {
+      "id": "yann-tiersen-rue-des-cascades",
+      "title": "Yann Tiersen - Rue des Cascades",
+      "artist": "Yann Tiersen",
+      "group": "Yann Tiersen",
+      "midi": "yann_tiersen/yann_tiersen_rue_des_cascades.mid"
+    },
+    {
+      "id": "yann-tiersen-sur-le-fil",
+      "title": "Yann Tiersen - Sur le fil",
+      "artist": "Yann Tiersen",
+      "group": "Yann Tiersen",
+      "midi": "yann_tiersen/yann_tiersen_sur_le_fil.mid"
+    },
+    {
+      "id": "yann-tiersen-la-dispute",
+      "title": "Yann Tiersen - La dispute",
+      "artist": "Yann Tiersen",
+      "group": "Yann Tiersen",
+      "midi": "yann_tiersen/yann_tiersen_la_dispute.mid"
+    },
+    {
       "id": "interstellar-main-theme",
       "title": "Interstellar - Main Theme",
       "artist": "Hans Zimmer",

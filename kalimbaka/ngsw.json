@@ -1,6 +1,6 @@
 {
   "configVersion": 1,
-  "timestamp": 1797802938311,
+  "timestamp": 1797805565132,
   "index": "/kalimbaka/index.html",
   "assetGroups": [
     {
@@ -165,6 +165,9 @@
         "/kalimbaka/songs/undertale/undertale_megalovania.mid",
         "/kalimbaka/songs/up/up_married_life.mid",
         "/kalimbaka/songs/varios/kate_bush_running_up_that_hill.mid",
+        "/kalimbaka/songs/yann_tiersen/yann_tiersen_la_dispute.mid",
+        "/kalimbaka/songs/yann_tiersen/yann_tiersen_rue_des_cascades.mid",
+        "/kalimbaka/songs/yann_tiersen/yann_tiersen_sur_le_fil.mid",
         "/kalimbaka/songs/yiruma/yiruma_river_flows_in_you.mid"
       ],
       "patterns": []
@@ -257,7 +260,7 @@
     "/kalimbaka/songs/hoobastank/hoobastank_the_reason.mid": "18c037bc2d641235176d4a13db9ce7673260bf9e",
     "/kalimbaka/songs/imagine_dragons/imagine_dragons_demons.mid": "03844edc5df54bb35c009fafba5fb789bf347352",
     "/kalimbaka/songs/imagine_dragons/imagine_dragons_radioactive.mid": "c1b3dce16995f99f2e9f6782d908006567fde100",
-    "/kalimbaka/songs/index.json": "0a69df8f4f0be297c59b46f6529674c23e2ca2e9",
+    "/kalimbaka/songs/index.json": "8d42751639434f140a81e5ecf44d471f3bdd13f3",
     "/kalimbaka/songs/interstellar/interstellar_hans_zimmer.mid": "5be82b1e604d2e5b0ba3595d4a04a6f7e59c0ec8",
     "/kalimbaka/songs/jack_savoretti/jack_savoretti_soldiers_eyes.mid": "6872671ea8a4aa98f8ad22b669dabc1deba41b7c",
     "/kalimbaka/songs/john_legend/john_legend_all_of_me.mid": "7734e076abe924117240fd67aa7066362133a02f",
@@ -316,6 +319,9 @@
     "/kalimbaka/songs/undertale/undertale_megalovania.mid": "d4544c0604da068c1b6b15ddd3f18338666442da",
     "/kalimbaka/songs/up/up_married_life.mid": "ba3f2a4020986cb157e5cfa2809536a28c450577",
     "/kalimbaka/songs/varios/kate_bush_running_up_that_hill.mid": "49ca8cd8aac1f5784493b14679c9a274f8b110b2",
+    "/kalimbaka/songs/yann_tiersen/yann_tiersen_la_dispute.mid": "eacb3d69bf38597f1d613d5cc80549826dc3af15",
+    "/kalimbaka/songs/yann_tiersen/yann_tiersen_rue_des_cascades.mid": "c63a3ef5a8243e3fcfe3c0b8d2fda55974f80b8d",
+    "/kalimbaka/songs/yann_tiersen/yann_tiersen_sur_le_fil.mid": "8ca521b9e9fc17b54ab02e9eaccbf36f2e34bbcc",
     "/kalimbaka/songs/yiruma/yiruma_river_flows_in_you.mid": "0baf7dd8f0dab9460fe8018cd55e33b7878fa1c7",
     "/kalimbaka/soundfonts/FluidR3MonoChangeLog.txt": "0656177fb683480fbda825d959ac965c93609e9c",
     "/kalimbaka/soundfonts/FluidR3Mono_GM.sf3": "f44caf59979de89fdd85eaf448c10a9732012300",
