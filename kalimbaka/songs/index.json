@@ -722,6 +722,13 @@
       "artist": "Damien Rice",
       "group": "Damien Rice",
       "midi": "damien_rice/damien_rice_9_crimes.mid"
+    },
+    {
+      "id": "hollow-knight-silksong-main-menu-theme",
+      "title": "Hollow Knight: Silksong - Main Menu Theme",
+      "artist": "Christopher Larkin",
+      "group": "Hollow Knight",
+      "midi": "hollow_knight/hollow_knight_silksong_main_menu_theme.mid"
     }
   ]
 }
