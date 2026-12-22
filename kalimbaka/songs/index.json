@@ -757,6 +757,13 @@
       "artist": "Crowded House",
       "group": "Crowded House",
       "midi": "crowded_house/crowded_house_four_seasons_in_one_day.mid"
+    },
+    {
+      "id": "crowded-house-four-seasons-in-one-day-easy",
+      "title": "Four Seasons in One Day (Fácil)",
+      "artist": "Crowded House",
+      "group": "Crowded House",
+      "midi": "crowded_house/crowded_house_four_seasons_in_one_day_easy.mid"
     }
   ]
 }
