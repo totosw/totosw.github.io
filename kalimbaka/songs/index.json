@@ -750,6 +750,13 @@
       "artist": "Christopher Larkin",
       "group": "Hollow Knight",
       "midi": "hollow_knight/hollow_knight_silksong_main_menu_theme.mid"
+    },
+    {
+      "id": "crowded-house-four-seasons-in-one-day",
+      "title": "Four Seasons in One Day",
+      "artist": "Crowded House",
+      "group": "Crowded House",
+      "midi": "crowded_house/crowded_house_four_seasons_in_one_day.mid"
     }
   ]
 }
