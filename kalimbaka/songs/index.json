@@ -486,27 +486,6 @@
       "midi": "amelie/la_valse_d_amelie_yann_tiersen.mid"
     },
     {
-      "id": "yann-tiersen-rue-des-cascades",
-      "title": "Yann Tiersen - Rue des Cascades",
-      "artist": "Yann Tiersen",
-      "group": "Yann Tiersen",
-      "midi": "yann_tiersen/yann_tiersen_rue_des_cascades.mid"
-    },
-    {
-      "id": "yann-tiersen-sur-le-fil",
-      "title": "Yann Tiersen - Sur le fil",
-      "artist": "Yann Tiersen",
-      "group": "Yann Tiersen",
-      "midi": "yann_tiersen/yann_tiersen_sur_le_fil.mid"
-    },
-    {
-      "id": "yann-tiersen-la-dispute",
-      "title": "Yann Tiersen - La dispute",
-      "artist": "Yann Tiersen",
-      "group": "Yann Tiersen",
-      "midi": "yann_tiersen/yann_tiersen_la_dispute.mid"
-    },
-    {
       "id": "interstellar-main-theme",
       "title": "Interstellar - Main Theme",
       "artist": "Hans Zimmer",
@@ -750,20 +729,6 @@
       "artist": "Christopher Larkin",
       "group": "Hollow Knight",
       "midi": "hollow_knight/hollow_knight_silksong_main_menu_theme.mid"
-    },
-    {
-      "id": "crowded-house-four-seasons-in-one-day",
-      "title": "Four Seasons in One Day",
-      "artist": "Crowded House",
-      "group": "Crowded House",
-      "midi": "crowded_house/crowded_house_four_seasons_in_one_day.mid"
-    },
-    {
-      "id": "crowded-house-four-seasons-in-one-day-easy",
-      "title": "Four Seasons in One Day (Fácil)",
-      "artist": "Crowded House",
-      "group": "Crowded House",
-      "midi": "crowded_house/crowded_house_four_seasons_in_one_day_easy.mid"
     }
   ]
 }
